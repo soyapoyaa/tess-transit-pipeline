@@ -3,7 +3,6 @@
 Independent batman transit model fitting and flux dilution analysis for TESS Objects of Interest (TOIs).
 
 **Author:** Suyasha Ghimire
-**Status:** Active research - submitted to Research Notes of the AAS (RNAAS)
 
 ---
 
@@ -22,7 +21,6 @@ Across 18 TESS planet candidates:
 - **TOI 6022.01** shows a depth 6.7× shallower than its catalog value, inconsistent with its measured contamination, likely a background eclipsing binary misclassified as a planet candidate, identified entirely from archival photometry with no telescope time
 - Contamination measured within 21 arcseconds does not significantly correlate with the depth offset (Spearman ρ = 0.17, p = 0.50), suggesting the true TESS photometric aperture (~80–100 arcseconds) extends well beyond the single-pixel search radius used here
 
-Full write-up submitted as a Research Note to RNAAS.
 
 ## Pipeline steps
 
